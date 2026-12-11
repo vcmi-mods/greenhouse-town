@@ -5,7 +5,9 @@
 			"120px" : "creature-bg-120px",
 			"130px" : "creature-bg-130px"
 		},
-		"nativeTerrain" : ["dirt"],
+		"nativeTerrain" : [
+			"dirt"
+		],
 		"alignment" : "good",
 		"boat" : "boatCastle",
 		"town" : {
