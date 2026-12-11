@@ -27,7 +27,7 @@
 			"selfmorale" : {
 				"type" : "MORALE",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX",
+				"valueType" : "AT_LEAST",
 				"description" : "{Positive morale}\nCossack Cucumber's morale cannot be decreased below +1",
 				"icon" : "icons/e_minot.png"
 			}

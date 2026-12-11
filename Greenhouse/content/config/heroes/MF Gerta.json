@@ -53,8 +53,7 @@
 			"bonuses" : {
 				"fireball" : {
 					"subtype" : "fireball",
-					"type" : "SPECIAL_SPELL_LEV",
-					"updater" : "TIMES_HERO_LEVEL",
+					"type" : "SPECIAL_SPELL_SCALING",
 					"val" : 3
 				}
 			}
